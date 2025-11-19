@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "dgSpecHash": "rr3ubJNrYxY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\fc\\Desktop\\API\\ECommerce\\ECommerce.Services\\ECommerce.Services.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\fc\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.20\\microsoft.windowsdesktop.app.ref.8.0.20.nupkg.sha512",
+    "C:\\Users\\fc\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.20\\microsoft.netcore.app.ref.8.0.20.nupkg.sha512",
+    "C:\\Users\\fc\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.20\\microsoft.aspnetcore.app.ref.8.0.20.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "Undefined",
+      "level": "Warning",
+      "message": "Problem reading the cache file C:\\Users\\fc\\Desktop\\API\\ECommerce\\ECommerce.Services\\obj\\project.nuget.cache : '0x00' is an invalid start of a value. Path: $ | LineNumber: 0 | BytePositionInLine: 0.",
+      "projectPath": "C:\\Users\\fc\\Desktop\\API\\ECommerce\\ECommerce.Services\\ECommerce.Services.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\fc\\Desktop\\API\\ECommerce\\ECommerce.Services\\ECommerce.Services.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.",
+      "projectPath": "C:\\Users\\fc\\Desktop\\API\\ECommerce\\ECommerce.Services\\ECommerce.Services.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\fc\\Desktop\\API\\ECommerce\\ECommerce.Services\\ECommerce.Services.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

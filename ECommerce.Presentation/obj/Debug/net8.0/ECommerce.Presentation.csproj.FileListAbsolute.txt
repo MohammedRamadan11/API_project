@@ -1,0 +1,17 @@
+C:\Users\fc\Desktop\API\ECommerce\ECommerce.Presentation\bin\Debug\net8.0\ECommerce.Presentation.deps.json
+C:\Users\fc\Desktop\API\ECommerce\ECommerce.Presentation\bin\Debug\net8.0\ECommerce.Presentation.dll
+C:\Users\fc\Desktop\API\ECommerce\ECommerce.Presentation\bin\Debug\net8.0\ECommerce.Presentation.pdb
+C:\Users\fc\Desktop\API\ECommerce\ECommerce.Presentation\bin\Debug\net8.0\ECommerce.Services.Abstraction.dll
+C:\Users\fc\Desktop\API\ECommerce\ECommerce.Presentation\bin\Debug\net8.0\ECommerce.Shared.dll
+C:\Users\fc\Desktop\API\ECommerce\ECommerce.Presentation\bin\Debug\net8.0\ECommerce.Services.Abstraction.pdb
+C:\Users\fc\Desktop\API\ECommerce\ECommerce.Presentation\bin\Debug\net8.0\ECommerce.Shared.pdb
+C:\Users\fc\Desktop\API\ECommerce\ECommerce.Presentation\obj\Debug\net8.0\ECommerce.Presentation.csproj.AssemblyReference.cache
+C:\Users\fc\Desktop\API\ECommerce\ECommerce.Presentation\obj\Debug\net8.0\ECommerce.Presentation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fc\Desktop\API\ECommerce\ECommerce.Presentation\obj\Debug\net8.0\ECommerce.Presentation.AssemblyInfoInputs.cache
+C:\Users\fc\Desktop\API\ECommerce\ECommerce.Presentation\obj\Debug\net8.0\ECommerce.Presentation.AssemblyInfo.cs
+C:\Users\fc\Desktop\API\ECommerce\ECommerce.Presentation\obj\Debug\net8.0\ECommerce.Presentation.csproj.CoreCompileInputs.cache
+C:\Users\fc\Desktop\API\ECommerce\ECommerce.Presentation\obj\Debug\net8.0\ECommerc.B7EE992F.Up2Date
+C:\Users\fc\Desktop\API\ECommerce\ECommerce.Presentation\obj\Debug\net8.0\ECommerce.Presentation.dll
+C:\Users\fc\Desktop\API\ECommerce\ECommerce.Presentation\obj\Debug\net8.0\refint\ECommerce.Presentation.dll
+C:\Users\fc\Desktop\API\ECommerce\ECommerce.Presentation\obj\Debug\net8.0\ECommerce.Presentation.pdb
+C:\Users\fc\Desktop\API\ECommerce\ECommerce.Presentation\obj\Debug\net8.0\ref\ECommerce.Presentation.dll

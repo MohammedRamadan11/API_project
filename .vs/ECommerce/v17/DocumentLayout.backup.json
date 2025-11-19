@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fc\\Desktop\\API\\ECommerce\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C777A83B-E19E-424D-93F8-0AB9B2FC0B8E}|ECommerce.Persistence\\ECommerce.Persistence.csproj|c:\\users\\fc\\desktop\\api\\ecommerce\\ecommerce.persistence\\data\\dbcontexts\\storedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C777A83B-E19E-424D-93F8-0AB9B2FC0B8E}|ECommerce.Persistence\\ECommerce.Persistence.csproj|solutionrelative:ecommerce.persistence\\data\\dbcontexts\\storedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C777A83B-E19E-424D-93F8-0AB9B2FC0B8E}|ECommerce.Persistence\\ECommerce.Persistence.csproj|c:\\users\\fc\\desktop\\api\\ecommerce\\ecommerce.persistence\\data\\configurations\\productconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C777A83B-E19E-424D-93F8-0AB9B2FC0B8E}|ECommerce.Persistence\\ECommerce.Persistence.csproj|solutionrelative:ecommerce.persistence\\data\\configurations\\productconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05EE997E-844A-4083-8D88-5F4CF7DF6EC0}|ECommerce.API\\ECommerce.API.csproj|c:\\users\\fc\\desktop\\api\\ecommerce\\ecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05EE997E-844A-4083-8D88-5F4CF7DF6EC0}|ECommerce.API\\ECommerce.API.csproj|solutionrelative:ecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{088E64E8-0FFC-430D-BA27-5917A1FC8594}|ECommerce.Domain\\ECommerce.Domain.csproj|c:\\users\\fc\\desktop\\api\\ecommerce\\ecommerce.domain\\entities\\productmodule\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{088E64E8-0FFC-430D-BA27-5917A1FC8594}|ECommerce.Domain\\ECommerce.Domain.csproj|solutionrelative:ecommerce.domain\\entities\\productmodule\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05EE997E-844A-4083-8D88-5F4CF7DF6EC0}|ECommerce.API\\ECommerce.API.csproj|c:\\users\\fc\\desktop\\api\\ecommerce\\ecommerce.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{05EE997E-844A-4083-8D88-5F4CF7DF6EC0}|ECommerce.API\\ECommerce.API.csproj|solutionrelative:ecommerce.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\fc\\Desktop\\API\\ECommerce\\ECommerce.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ECommerce.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\fc\\Desktop\\API\\ECommerce\\ECommerce.API\\appsettings.Development.json",
+              "RelativeToolTip": "ECommerce.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-18T17:21:16.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StoreDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\fc\\Desktop\\API\\ECommerce\\ECommerce.Persistence\\Data\\DbContexts\\StoreDbContext.cs",
+              "RelativeDocumentMoniker": "ECommerce.Persistence\\Data\\DbContexts\\StoreDbContext.cs",
+              "ToolTip": "C:\\Users\\fc\\Desktop\\API\\ECommerce\\ECommerce.Persistence\\Data\\DbContexts\\StoreDbContext.cs",
+              "RelativeToolTip": "ECommerce.Persistence\\Data\\DbContexts\\StoreDbContext.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:59:33.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductConfigurations.cs",
+              "DocumentMoniker": "C:\\Users\\fc\\Desktop\\API\\ECommerce\\ECommerce.Persistence\\Data\\Configurations\\ProductConfigurations.cs",
+              "RelativeDocumentMoniker": "ECommerce.Persistence\\Data\\Configurations\\ProductConfigurations.cs",
+              "ToolTip": "C:\\Users\\fc\\Desktop\\API\\ECommerce\\ECommerce.Persistence\\Data\\Configurations\\ProductConfigurations.cs",
+              "RelativeToolTip": "ECommerce.Persistence\\Data\\Configurations\\ProductConfigurations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:21:34.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\fc\\Desktop\\API\\ECommerce\\ECommerce.Domain\\Entities\\ProductModule\\Product.cs",
+              "RelativeDocumentMoniker": "ECommerce.Domain\\Entities\\ProductModule\\Product.cs",
+              "ToolTip": "C:\\Users\\fc\\Desktop\\API\\ECommerce\\ECommerce.Domain\\Entities\\ProductModule\\Product.cs",
+              "RelativeToolTip": "ECommerce.Domain\\Entities\\ProductModule\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T14:30:44.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fc\\Desktop\\API\\ECommerce\\ECommerce.API\\Program.cs",
+              "RelativeDocumentMoniker": "ECommerce.API\\Program.cs",
+              "ToolTip": "C:\\Users\\fc\\Desktop\\API\\ECommerce\\ECommerce.API\\Program.cs",
+              "RelativeToolTip": "ECommerce.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T20:19:10.488Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
